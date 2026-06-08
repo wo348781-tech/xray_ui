@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+.env
+.env.*
+
+# Models and generated inference output
+*.pt
+*.pth
+*.onnx
+output/
+outputs/
+xray_ui_output/
+
+# Packaging
+build/
+dist/
+*.spec
+*.zip
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
